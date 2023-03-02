@@ -1,5 +1,3 @@
-# Create a AnnaDB connection
-
 ### Create a new AnnaDB instance 
 ```c++
 #include "connection.hpp"
