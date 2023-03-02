@@ -1,0 +1,1 @@
+[![AnnaDB Logo](https://annadb.dev/assets/img/logo_colored.svg)](https://annadb.dev)
