@@ -4,7 +4,7 @@ This is a C++ driver built for type-safe query creation.
 AnnaDB uses a custom query language called [TySON](https://github.com/roman-right/tyson)
 
 
-## Required
+## Requirements
 - [zeromq](https://zeromq.org/download/)
 - cmake >= 3.24
 
@@ -13,8 +13,6 @@ AnnaDB uses a custom query language called [TySON](https://github.com/roman-righ
 
 - googletest
 
-## Docs
-- generated via `doxygen` under [docs](https://anna-team.github.io/cpp_driver/html/annotated.html)
 
 ## local development
 - create a AnnaDB instance via `docker-compose up` access the DB via port `10001` on `localhost`
