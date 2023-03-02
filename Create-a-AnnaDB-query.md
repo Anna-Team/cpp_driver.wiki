@@ -189,7 +189,7 @@ query.find(
 
 ```
 
-# The sort query
+## The sort query
 - can __not__ be used alone
 - must be used with the `Sort` class
 - possible choices are `ASC`, `DESC` both can be used static
@@ -222,7 +222,7 @@ query.find(annadb::Query::Find::GT(min_num))
 
 ```
 
-# The limit query
+## The limit query
 - can __not__ be used alone
 - needs an integral
 ```c++
@@ -239,7 +239,7 @@ query.find(
 
 ```
 
-# The offset query
+## The offset query
 - can __not__ be used alone
 - needs an integral
 ```c++
@@ -256,7 +256,7 @@ query.find(
 
 ```
 
-# The update query
+## The update query
 - can __not__ be used alone and must be the last if you combine multiple statements
 - you can either use `annadb::Query::UpdateType::Set` to set a field to a specific value or 
 `annadb::Query::UpdateType::Inc` to increase a field by a specific value
@@ -284,7 +284,7 @@ query.get(val_1).limit<short>(5);
 
 ```
 
-# The delete query
+## The delete query
 - can __not__ be used alone and must be the last if you combine multiple statements
 ```c++
 #include "query.hpp"
